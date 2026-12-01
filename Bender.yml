@@ -2,7 +2,7 @@ package:
   name: cluster_peripherals
 
 dependencies:
-  hci:                    { git: "https://github.com/pulp-platform/hci.git", version: "2.6.1" }
+  hci:                    { git: "https://github.com/pulp-platform/hci.git", version: "2.6.3" }
 
 sources:
   - cluster_control_unit/cluster_control_unit.sv
